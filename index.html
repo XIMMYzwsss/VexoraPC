@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#070707">
+    <meta
+      name="description"
+      content="Vexora is a Windows companion for Spotify and Deezer, with synced lyrics, playback controls, and more."
+    >
+    <title>Vexora — Your music, in view</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Vexora home">
+          <img src="vexora-logo.png" width="32" height="32" alt="">
+          <span class="brand-wordmark">Vex<span class="brand-spot">ora</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#features">Features</a>
+          <a href="#about">About</a>
+          <a class="nav-download" href="#download">Download <span aria-hidden="true">↓</span></a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="top" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>A WINDOWS MUSIC COMPANION</p>
+            <h1 id="hero-title">Your music.<br><span>Your lyrics.</span><br><span>In view.</span></h1>
+            <p class="hero-description">
+              Vexora is a Windows companion for Spotify and Deezer, with optional app patches,
+              live synced lyrics, playback controls, and a compact lyrics overlay.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary is-disabled" data-download-link href="#download" aria-disabled="true" tabindex="-1">
+                Get Vexora for Windows <span class="button-icon" aria-hidden="true">↓</span>
+              </a>
+              <a class="button button-quiet" href="#features">Explore features <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="download-status" data-download-status role="status">Downloads the latest Vexora Windows ZIP release.</p>
+          </div>
+
+          <div class="app-frame">
+            <div class="app-frame__label"><span>VEXORA / WINDOWS</span></div>
+            <div class="app-frame__window">
+              <iframe
+                src="preview/index.html"
+                title="Vexora desktop app preview"
+                loading="eager"
+              ></iframe>
+            </div>
+            <p class="app-frame__caption">Illustrative preview of the Vexora desktop app.</p>
+          </div>
+
+          <div class="hero-foot" aria-hidden="true">
+            <span>BUILT FOR WINDOWS</span>
+            <span class="scroll-hint"><span class="scroll-line"></span>SCROLL TO EXPLORE</span>
+            <span>SPOTIFY + DEEZER</span>
+          </div>
+        </section>
+
+        <section class="section intro" id="about" data-reveal aria-labelledby="about-title">
+          <div class="section-label"><span>01</span> WHAT IT IS</div>
+          <div class="intro-content">
+            <h2 id="about-title">A better sidekick<br><span>for listening.</span></h2>
+            <p>
+              Vexora is a Windows desktop companion for Spotify and Deezer. It can apply optional
+              app patches, follow synced lyrics, control playback, and share your listening with
+              other apps.
+            </p>
+          </div>
+        </section>
+
+        <section class="section details" id="features" data-reveal aria-labelledby="features-title">
+          <div class="section-label"><span>02</span> MADE FOR THE MOMENT</div>
+          <div class="detail-grid">
+            <h2 class="visually-hidden" id="features-title">Vexora features</h2>
+            <article class="detail-card">
+              <span class="card-number">PATCH / 01</span>
+              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M8 4h8v4a4 4 0 0 1-8 0V4Zm4 8v8m-4 0h8M5 4h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <h3>Optional app patches</h3>
+              <p>Apply Vexora tweaks to Spotify and Deezer desktop apps, including ad blocking and profile changes.</p>
+            </article>
+            <article class="detail-card">
+              <span class="card-number">LISTEN / 02</span>
+              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 18V6m4 9V9m5 12V3m5 12V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+              <h3>Lyrics in sync</h3>
+              <p>Follow the song line by line, with optional word-by-word karaoke highlighting.</p>
+            </article>
+            <article class="detail-card">
+              <span class="card-number">CONTROL / 03</span>
+              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 6v12l9-6-9-6Zm10 0v12l7-6-7-6Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+              <h3>Playback at hand</h3>
+              <p>See what’s playing and reach play, pause, skip, and seek controls from Vexora.</p>
+            </article>
+            <article class="detail-card">
+              <span class="card-number">OVERLAY / 04</span>
+              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="5" width="17" height="14" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M7 10h10M7 14h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+              <h3>Lyrics that stay visible</h3>
+              <p>Turn on the compact Dynamic Island-style lyrics pill while the main player stays open.</p>
+            </article>
+            <article class="detail-card">
+              <span class="card-number">SHARE / 05</span>
+              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 18.5c-1.6 0-3-1.3-3-3V8.5c0-1.6 1.4-3 3-3h10c1.6 0 3 1.4 3 3v7c0 1.7-1.4 3-3 3h-2l-3 2-3-2H7Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="9" cy="12" r="1" fill="currentColor"/><circle cx="12" cy="12" r="1" fill="currentColor"/><circle cx="15" cy="12" r="1" fill="currentColor"/></svg></span>
+              <h3>Discord Rich Presence</h3>
+              <p>Show your current listening on Discord, with controls for which supported player appears.</p>
+            </article>
+            <article class="detail-card">
+              <span class="card-number">HISTORY / 06</span>
+              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 1 0 2.3-5.6L4 8.5M4 4v4.5h4.5M12 7v5l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <h3>Your recent listens</h3>
+              <p>Keep a local listening history and see your top tracks and artists in the app.</p>
+            </article>
+            <article class="detail-card">
+              <span class="card-number">OPTIONAL / 07</span>
+              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M8 7v10m8-12v14M4 10v4m16-5v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+              <h3>Mic audio routing</h3>
+              <p>Optionally mix player audio with your microphone through VB-CABLE for voice chat.</p>
+            </article>
+            <article class="detail-card">
+              <span class="card-number">INTEGRATE / 08</span>
+              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M8 8H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-3m-2-9h8v8m-8 0 8-8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <h3>Local Now Playing API</h3>
+              <p>Let other apps on your PC read the current track, artist, lyrics, and cover from Vexora.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section download" id="download" data-reveal aria-labelledby="download-title">
+          <div class="download-panel">
+            <div class="download-glow" aria-hidden="true"></div>
+            <div class="download-copy">
+              <p class="eyebrow">WINDOWS DESKTOP APP</p>
+              <h2 id="download-title">Keep the music<br><span>in view.</span></h2>
+              <p class="download-description">
+                Download the latest Vexora Windows ZIP from the current GitHub release.
+              </p>
+              <a class="button button-primary is-disabled" data-download-link href="#download" aria-disabled="true" tabindex="-1">
+                Download for Windows <span class="button-icon" aria-hidden="true">↓</span>
+              </a>
+              <p class="download-status" data-download-status role="status">Downloads the latest Vexora Windows ZIP release.</p>
+            </div>
+            <div class="download-card" aria-hidden="true">
+              <div class="download-card-mark"><span></span><span></span><span></span></div>
+              <span class="file-tag">VEXORA / WINDOWS</span>
+              <strong>Desktop<br>companion</strong>
+              <div class="file-footer"><span>SPOTIFY + DEEZER</span><span>↓</span></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <a class="brand footer-brand" href="#top" aria-label="Vexora home">
+          <img src="vexora-logo.png" width="32" height="32" alt="">
+          <span class="brand-wordmark">Vex<span class="brand-spot">ora</span></span>
+        </a>
+        <p>Vexora is an independent project and is not affiliated with Spotify or Deezer.</p>
+        <a class="back-top" href="#top">BACK TO TOP <span aria-hidden="true">↑</span></a>
+      </footer>
+    </div>
+  </body>
+</html>
