@@ -1,6 +1,7 @@
 "use strict";
 
-const WINDOWS_DOWNLOAD_URL = "";
+const WINDOWS_DOWNLOAD_URL =
+  "https://github.com/XIMMYzwsss/VexoraSpotifyPC/releases/latest/download/public.zip";
 
 const downloadLinks = document.querySelectorAll("[data-download-link]");
 const downloadStatuses = document.querySelectorAll("[data-download-status]");
@@ -28,7 +29,7 @@ function configureDownloads() {
 
   if (isValidUrl) {
     downloadStatuses.forEach((status) => {
-      status.textContent = "Opens the Vexora Windows release in a new tab.";
+      status.textContent = "Downloads the latest Vexora Windows ZIP release.";
     });
   }
 }
