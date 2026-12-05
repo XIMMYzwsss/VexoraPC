@@ -22,8 +22,25 @@
         <nav class="site-nav" aria-label="Main navigation">
           <a href="#features">Features</a>
           <a href="#about">About</a>
+          <button
+            class="nav-audio-toggle"
+            id="audio-toggle"
+            type="button"
+            aria-label="Play background music"
+            aria-pressed="false"
+            data-playing="false"
+            title="Play background music"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 10v4h4l5 4V6l-5 4H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              <path class="audio-toggle__waves" d="M16 9a5 5 0 0 1 0 6m2-8a8 8 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              <path class="audio-toggle__muted" d="m16 9 5 6m0-6-5 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <span id="audio-toggle-label">PLAY MUSIC</span>
+          </button>
           <a class="nav-download" href="#download">Download <span aria-hidden="true">↓</span></a>
         </nav>
+        <span id="audio-status" class="visually-hidden" role="status" aria-live="polite"></span>
       </header>
 
       <main>
@@ -33,7 +50,7 @@
             <h1 id="hero-title">Your music.<br><span>Your lyrics.</span><br><span>In view.</span></h1>
             <p class="hero-description">
               Vexora is a Windows companion for Spotify and Deezer, with optional app patches,
-              live synced lyrics, playback controls, and a compact lyrics overlay.
+              live synced lyrics, playback controls, and Discord Rich Presence.
             </p>
             <div class="hero-actions">
               <a class="button button-primary is-disabled" data-download-link href="#download" aria-disabled="true" tabindex="-1">
@@ -45,15 +62,49 @@
           </div>
 
           <div class="app-frame">
-            <div class="app-frame__label"><span>VEXORA / WINDOWS</span></div>
-            <div class="app-frame__window">
-              <iframe
-                src="preview/index.html"
-                title="Vexora desktop app preview"
-                loading="eager"
-              ></iframe>
+            <div class="app-frame__label"><span>REAL VEXORA / WINDOWS SCREENS</span></div>
+            <div class="app-frame__window" role="group" aria-label="Screenshots of the Vexora desktop app">
+              <img
+                id="app-screenshot"
+                class="app-frame__screenshot app-frame__screenshot--main"
+                src="screenshots/vexora-lyrics.png"
+                alt="Vexora desktop app showing a track, playback controls, and synced lyrics."
+                fetchpriority="high"
+              >
             </div>
-            <p class="app-frame__caption">Illustrative preview of the Vexora desktop app.</p>
+            <div class="app-frame__thumbnails" role="group" aria-label="Choose a Vexora screenshot">
+              <button
+                class="app-frame__thumbnail"
+                type="button"
+                data-screenshot="screenshots/vexora-player-save-your-tears.png"
+                data-alt="Vexora player view showing album art, playback controls, and synced lyrics."
+                aria-label="Show screenshot 1 of 3"
+                aria-pressed="false"
+              >
+                <img src="screenshots/vexora-player-save-your-tears.png" alt="" loading="lazy">
+              </button>
+              <button
+                class="app-frame__thumbnail"
+                type="button"
+                data-screenshot="screenshots/vexora-lyrics.png"
+                data-alt="Vexora desktop app showing a track, playback controls, and synced lyrics."
+                aria-label="Show screenshot 2 of 3"
+                aria-pressed="true"
+              >
+                <img src="screenshots/vexora-lyrics.png" alt="" loading="lazy">
+              </button>
+              <button
+                class="app-frame__thumbnail"
+                type="button"
+                data-screenshot="screenshots/vexora-lyrics-alternate.png"
+                data-alt="Another Vexora desktop screenshot showing synced lyrics and album artwork."
+                aria-label="Show screenshot 3 of 3"
+                aria-pressed="false"
+              >
+                <img src="screenshots/vexora-lyrics-alternate.png" alt="" loading="lazy">
+              </button>
+            </div>
+            <p class="app-frame__caption" id="app-screenshot-caption" aria-live="polite">Screenshot 2 of 3 — Vexora for Windows.</p>
           </div>
 
           <div class="hero-foot" aria-hidden="true">
@@ -98,31 +149,25 @@
               <p>See what’s playing and reach play, pause, skip, and seek controls from Vexora.</p>
             </article>
             <article class="detail-card">
-              <span class="card-number">OVERLAY / 04</span>
-              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="5" width="17" height="14" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M7 10h10M7 14h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
-              <h3>Lyrics that stay visible</h3>
-              <p>Turn on the compact Dynamic Island-style lyrics pill while the main player stays open.</p>
-            </article>
-            <article class="detail-card">
-              <span class="card-number">SHARE / 05</span>
+              <span class="card-number">SHARE / 04</span>
               <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 18.5c-1.6 0-3-1.3-3-3V8.5c0-1.6 1.4-3 3-3h10c1.6 0 3 1.4 3 3v7c0 1.7-1.4 3-3 3h-2l-3 2-3-2H7Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="9" cy="12" r="1" fill="currentColor"/><circle cx="12" cy="12" r="1" fill="currentColor"/><circle cx="15" cy="12" r="1" fill="currentColor"/></svg></span>
               <h3>Discord Rich Presence</h3>
               <p>Show your current listening on Discord, with controls for which supported player appears.</p>
             </article>
             <article class="detail-card">
-              <span class="card-number">HISTORY / 06</span>
+              <span class="card-number">HISTORY / 05</span>
               <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 1 0 2.3-5.6L4 8.5M4 4v4.5h4.5M12 7v5l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
               <h3>Your recent listens</h3>
               <p>Keep a local listening history and see your top tracks and artists in the app.</p>
             </article>
             <article class="detail-card">
-              <span class="card-number">OPTIONAL / 07</span>
+              <span class="card-number">OPTIONAL / 06</span>
               <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M8 7v10m8-12v14M4 10v4m16-5v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
               <h3>Mic audio routing</h3>
               <p>Optionally mix player audio with your microphone through VB-CABLE for voice chat.</p>
             </article>
             <article class="detail-card">
-              <span class="card-number">INTEGRATE / 08</span>
+              <span class="card-number">INTEGRATE / 07</span>
               <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M8 8H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-3m-2-9h8v8m-8 0 8-8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
               <h3>Local Now Playing API</h3>
               <p>Let other apps on your PC read the current track, artist, lyrics, and cover from Vexora.</p>
@@ -137,7 +182,7 @@
               <p class="eyebrow">WINDOWS DESKTOP APP</p>
               <h2 id="download-title">Keep the music<br><span>in view.</span></h2>
               <p class="download-description">
-                Download the latest Vexora Windows ZIP.
+                Download the latest Vexora Windows ZIP from the current GitHub release.
               </p>
               <a class="button button-primary is-disabled" data-download-link href="#download" aria-disabled="true" tabindex="-1">
                 Download for Windows <span class="button-icon" aria-hidden="true">↓</span>
