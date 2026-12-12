@@ -22,3 +22,16 @@ Vexora is an independent project and is not affiliated with Spotify or Deezer. T
 ## License
 
 The VexoraSite project is licensed under the MIT License; see `LICENSE`. Third-party software and assets retain their own licenses, including the Inter font license at `preview/fonts/Inter-OFL.txt`.
+
+## Lyrics Credits
+
+A huge thank you to the following projects and services for making Vexora's lyrics functionality possible:
+
+- [BiniLyrics](https://lyrics-api.binimum.org/)
+- [Unison](https://unison.boidu.dev/)
+- [LRCMux](https://api.lrcmux.dev/)
+- [LRCLIB](https://lrclib.net/)
+
+Vexora uses these services to retrieve synced and word-level lyrics, helping provide its karaoke-style lyrics experience.
+
+All credit belongs to the respective developers and contributors. Vexora is not affiliated with or the owner of these services or their lyric databases.
