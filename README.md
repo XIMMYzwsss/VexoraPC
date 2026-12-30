@@ -12,7 +12,7 @@ The download buttons point to `public.zip` from the latest GitHub Release. Keep 
 
 ## Publish with GitHub Pages
 
-1. Create a GitHub repository and upload `index.html`, `styles.css`, `script.js`, `README.md`, `vexora-logo.png`, and the entire `audio/`, `preview/`, and `screenshots/` folders to its root.
+1. Make sure `index.html`, `styles.css`, `script.js`, `README.md`, `vexora-logo.png`, and the entire `audio/`, `preview/`, and `screenshots/` folders are present in the repository root.
 2. In the repository, open **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, select the `main` branch and `/ (root)`, then save.
 4. GitHub will show the published site URL in the Pages settings.
