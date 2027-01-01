@@ -6,13 +6,6 @@ The hero displays three real Vexora for Windows screenshots in `screenshots/`.
 The background music uses the user-supplied track in `audio/vexora-ambient.mp3` at 30% volume. Playback is attempted on load, but browsers may require a first interaction before allowing sound; the mute choice is saved.
 The Inter font's license is included at `preview/fonts/Inter-OFL.txt`.
 
-## Tech Stack
-
-- [Google Antigravity](https://antigravity.google/) for AI-assisted development.
-- HTML, CSS, and JavaScript.
-- [Luau](https://luau.org/) for scripting.
-- GitHub Pages for hosting.
-
 ## Windows download
 
 The download buttons point to `public.zip` from the latest GitHub Release. Keep that asset name consistent when publishing a new release so the buttons automatically follow it.
